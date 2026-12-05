@@ -90,6 +90,7 @@
 - [PBCT](https://github.com/marin-m/pbtk) - Protobuf逆向工程与模糊测试套件
 - [protobuf-decoder](https://github.com/mildsunrise/protobuf-decoder) - 在线Protobuf解码器
 - [protobuf-editor](https://github.com/protobuf-editor/protobuf-editor) - Protobuf消息编辑器
+- [bytepeel](https://github.com/Pinta365/bytepeel) - 无需 .proto 文件递归解码 Protobuf（以及外层的 hex、base64、gzip/zstd、CBOR、MessagePack），输出带字节范围的 JSON，对有歧义的字段给出排序后的候选解释；可修改字段并按原编码重新打包。提供 CLI、MCP 服务器和 npm 包
 
 ### 开发工具
 - [protoc](https://github.com/protocolbuffers/protobuf) - Protobuf编译器
